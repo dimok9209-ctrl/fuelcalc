@@ -1,0 +1,20 @@
+[project]
+name = "fuelcalc"
+version = "0.1.0"
+description = "A simple vehicle fuel consumption calculator"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "dimok9209-ctrl" }
+]
+keywords = ["fuel", "fuel-consumption", "calculator", "vehicles"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://github.com/dimok9209-ctrl/fuelcalc"
+Issues = "https://github.com/dimok9209-ctrl/fuelcalc/issues"
